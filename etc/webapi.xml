@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Webapi:etc/webapi.xsd">
+    <route url="/V1/magedock/config/sections" method="GET">
+        <service class="MageDock\Config\Api\ConfigManagementInterface" method="getSections"/>
+        <resources>
+            <resource ref="MageDock_Config::config"/>
+        </resources>
+    </route>
+    <route url="/V1/magedock/config/sections/:sectionId" method="GET">
+        <service class="MageDock\Config\Api\ConfigManagementInterface" method="getSection"/>
+        <resources>
+            <resource ref="MageDock_Config::config"/>
+        </resources>
+    </route>
+    <!-- The section id goes in the body: with a path parameter, Magento's ParamsOverrider
+         inspects a one-key body as a data object and fails on free-form ("mixed") values. -->
+    <route url="/V1/magedock/config/section" method="PUT">
+        <service class="MageDock\Config\Api\ConfigManagementInterface" method="saveSection"/>
+        <resources>
+            <resource ref="MageDock_Config::config_save"/>
+        </resources>
+    </route>
+</routes>

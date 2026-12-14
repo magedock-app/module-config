@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- system.xml lives in etc/adminhtml, so in the REST area the config structure is empty.
+         Read it in the adminhtml scope, for our reads and for Magento\Config\Model\Config::save(). -->
+    <type name="Magento\Config\Model\Config\Structure\Data">
+        <arguments>
+            <argument name="configScope" xsi:type="object">adminhtmlConfigScope</argument>
+        </arguments>
+    </type>
+</config>

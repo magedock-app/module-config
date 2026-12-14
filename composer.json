@@ -1,0 +1,27 @@
+{
+    "name": "magedock/module-config",
+    "description": "MageDock Config: read and change Stores > Configuration from the MageDock app.",
+    "type": "magento2-module",
+    "version": "0.1.0",
+    "license": "OSL-3.0",
+    "require": {
+        "php": "~8.2.0||~8.3.0||~8.4.0",
+        "magedock/module-core": "^0.1.0",
+        "magento/framework": "*",
+        "magento/module-config": "*",
+        "magento/module-store": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "MageDock\\Config\\": ""
+        }
+    },
+    "homepage": "https://magedock.app",
+    "support": {
+        "issues": "https://github.com/magedock-app/module-config/issues",
+        "source": "https://github.com/magedock-app/module-config"
+    }
+}
