@@ -16,7 +16,7 @@ bin/magento setup:upgrade
 
 Or every MageDock module at once: `composer require magedock/magedock`.
 
-Tested with Magento Open Source 2.4.9 on PHP 8.4 (PHP 8.2 to 8.4 supported). Access follows the store's ACL: give the admin role
+Tested with Magento Open Source 2.4.9 on PHP 8.4 (PHP 8.2 to 8.5 supported). Access follows the store's ACL: give the admin role
 or integration the resources under "MageDock App".
 
 ## License
